@@ -3,8 +3,6 @@
 IT guy from Germany 🇩🇪  
 I build stuff that I find interesting.
 
-Running [Verto-IT](https://www.verto-it.com/) on the side.
-
 ### Things I love
 
 <p align="left">
