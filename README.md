@@ -1,7 +1,8 @@
 ### Hey, I'm Florian 👋
 
-IT guy from Germany 🇩🇪  
-I build stuff that I find interesting.
+IT guy from Germany 🇩🇪
+Started building websites in 2017, got into Unity and C# in 2018
+and have been building things ever since.
 
 ### Things I love
 
